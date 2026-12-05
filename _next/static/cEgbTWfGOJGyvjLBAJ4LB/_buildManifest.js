@@ -1,6 +1,6 @@
 self.__BUILD_MANIFEST = {
   "/": [
-    "static/chunks/75b4ed62a730c8c7.js"
+    "static/chunks/057d7669e300fc73.js"
   ],
   "/404": [
     "static/chunks/fde91498dfdcfe08.js"
@@ -9,10 +9,10 @@ self.__BUILD_MANIFEST = {
     "static/chunks/ab09c2b031eee394.js"
   ],
   "/about": [
-    "static/chunks/464c226371fa4056.js"
+    "static/chunks/2345025012167484.js"
   ],
   "/blog/[id]": [
-    "static/chunks/b837538d2cb50f39.js"
+    "static/chunks/434bdd2916f51ef0.js"
   ],
   "/tags/[id]": [
     "static/chunks/c1f30de081cf87e9.js"
