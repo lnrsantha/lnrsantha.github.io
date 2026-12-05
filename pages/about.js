@@ -348,7 +348,7 @@ const styles = `
 
 const home_page_url = "https://lnrsantha.github.io/";
 const description =
-  "I'm Santha Lakshmi Narayana working as Software Engineer in Bengaluru, India.";
+  "I'm Lakshmi Narayana Santha working as Software Engineer in Bengaluru, India.";
 
 export default function About_Page(props) {
   return (
@@ -357,11 +357,11 @@ export default function About_Page(props) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={description} />
-        <meta name="author" content="Santha Lakshmi Narayana" />
+        <meta name="author" content="Lakshmi Narayana Santha" />
 
         <meta
           property="og:title"
-          content={"About - Santha Lakshmi Narayana"}
+          content={"About - Lakshmi Narayana Santha"}
           key="ogtitle"
         />
         <meta property="og:description" content={description} key="ogdesc" />
@@ -379,14 +379,14 @@ export default function About_Page(props) {
         />
         <meta
           property="og:site_name"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogsitename"
         />
 
         <meta name="twitter:card" content="summary" />
         <meta
           name="twitter:title"
-          content={"About - Santha Lakshmi Narayana"}
+          content={"About - Lakshmi Narayana Santha"}
         />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:url" content={home_page_url + "about"} />
@@ -403,7 +403,7 @@ export default function About_Page(props) {
           href="https://lnrsantha.github.io/about"
         />
 
-        <title>{"About - Santha Lakshmi Narayana"}</title>
+        <title>{"About - Lakshmi Narayana Santha"}</title>
 
         <style type="text/css">{styles}</style>
       </Head>
@@ -443,7 +443,7 @@ export default function About_Page(props) {
           <div className="about-info">
             <p className="about-heading">#Don't study but learn</p>
             <p className="about-info-description">
-              Hello, I'm <b>Santha Lakshmi Narayana</b>, Application Development
+              Hello, I'm <b>Lakshmi Narayana Santha</b>, Application Development
               Engineer at Arista Networks in Bengaluru, India.
             </p>
 

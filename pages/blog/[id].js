@@ -290,12 +290,12 @@ export default function Blog({ postMetadata, postContent }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={postMetadata.description} />
-        <meta name="author" content="Santha Lakshmi Narayana" />
+        <meta name="author" content="Lakshmi Narayana Santha" />
         <meta name="keywords" content={postMetadata.keywords.join(",")} />
 
         <meta
           property="og:title"
-          content={postMetadata.title + "- Santha Lakshmi Narayana"}
+          content={postMetadata.title + "- Lakshmi Narayana Santha"}
           key="ogtitle"
         />
         <meta
@@ -321,14 +321,14 @@ export default function Blog({ postMetadata, postContent }) {
         />
         <meta
           property="og:site_name"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogsitename"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content={postMetadata.title + "- Santha Lakshmi Narayana"}
+          content={postMetadata.title + "- Lakshmi Narayana Santha"}
         />
         <meta name="twitter:description" content={postMetadata.description} />
         <meta
@@ -348,7 +348,7 @@ export default function Blog({ postMetadata, postContent }) {
           href={home_page_url + "blog/" + postMetadata.id}
         />
 
-        <title>{postMetadata.title + "- Santha Lakshmi Narayana"}</title>
+        <title>{postMetadata.title + "- Lakshmi Narayana Santha"}</title>
 
         <link
           rel="stylesheet"

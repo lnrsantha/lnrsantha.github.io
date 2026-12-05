@@ -72,8 +72,8 @@ export default function Contact_Page(props) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={description} />
-        <meta name="author" content="Santha Lakshmi Narayana" />
-        <link rel="icon" href="/images/santha lakshmi narayana logo.png?" />
+        <meta name="author" content="Lakshmi Narayana Santha" />
+        <link rel="icon" href="/images/Lakshmi Narayana Santha logo.png?" />
 
         <meta property="og:title" content={"About"} key="ogtitle" />
         <meta property="og:description" content={description} key="ogdesc" />
@@ -91,12 +91,12 @@ export default function Contact_Page(props) {
         />
         <meta
           property="og:site_name"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogsitename"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={"Santha Lakshmi Narayana"} />
+        <meta name="twitter:title" content={"Lakshmi Narayana Santha"} />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:url" content={home_page_url + "about"} />
         <meta name="twitter:site" content="@santhalakshminarayana" />

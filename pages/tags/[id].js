@@ -23,11 +23,11 @@ export default function Tags({ postsMetaData, tagName }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={"Posts about " + tagName} />
-        <meta name="author" content="Santha Lakshmi Narayana" />
+        <meta name="author" content="Lakshmi Narayana Santha" />
 
         <meta
           property="og:title"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogtitle"
         />
         <meta
@@ -53,12 +53,12 @@ export default function Tags({ postsMetaData, tagName }) {
         />
         <meta
           property="og:site_name"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogsitename"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={"Santha Lakshmi Narayana"} />
+        <meta name="twitter:title" content={"Lakshmi Narayana Santha"} />
         <meta name="twitter:description" content={"Posts about " + tagName} />
         <meta name="twitter:url" content={home_page_url + "tags/" + tagName} />
         <meta name="twitter:site" content="@santhalakshminarayana" />
@@ -71,7 +71,7 @@ export default function Tags({ postsMetaData, tagName }) {
         <link rel="icon" href="/images/santha-lakshmi-narayana-logo.png?" />
         <link rel="canonical" href={home_page_url + "tags/" + tagName} />
 
-        <title>{"Santha Lakshmi Narayana"}</title>
+        <title>{"Lakshmi Narayana Santha"}</title>
       </Head>
 
       <Header />

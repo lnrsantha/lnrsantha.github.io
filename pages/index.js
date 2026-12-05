@@ -20,7 +20,7 @@ const header_background = c4,
 
 const home_page_url = "https://lnrsantha.github.io/";
 const description =
-  "I'm Santha Lakshmi Narayana, a voyager on mission exploring digital universe to understand how it works.";
+  "I'm Lakshmi Narayana Santha, a voyager on mission exploring digital universe to understand how it works.";
 
 export default function Home({ postsMetaData }) {
   return (
@@ -29,19 +29,19 @@ export default function Home({ postsMetaData }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={description} />
-        <meta name="author" content="Santha Lakshmi Narayana" />
+        <meta name="author" content="Lakshmi Narayana Santha" />
         <meta name="keywords" content={"Blog,Tutorial,Python,Javascript"} />
 
         <meta
           property="og:title"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogtitle"
         />
         <meta property="og:description" content={description} key="ogdesc" />
         <meta property="og:url" content={home_page_url} key="ogurl" />
         <meta
           property="og:image"
-          content={home_page_url + "images/santha lakshmi narayana logo.png"}
+          content={home_page_url + "images/Lakshmi Narayana Santha logo.png"}
           key="ogimage"
         />
         <meta property="og:type" content="article" />
@@ -52,18 +52,18 @@ export default function Home({ postsMetaData }) {
         />
         <meta
           property="og:site_name"
-          content={"Santha Lakshmi Narayana"}
+          content={"Lakshmi Narayana Santha"}
           key="ogsitename"
         />
 
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content={"Santha Lakshmi Narayana"} />
+        <meta name="twitter:title" content={"Lakshmi Narayana Santha"} />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:url" content={home_page_url} />
         <meta name="twitter:site" content="@santhalakshminarayana" />
         <meta
           name="twitter:image"
-          content={home_page_url + "images/santha lakshmi narayana logo.png"}
+          content={home_page_url + "images/Lakshmi Narayana Santha logo.png"}
         />
         <meta name="twitter:creator" content="@santhalakshminarayana" />
 
@@ -74,7 +74,7 @@ export default function Home({ postsMetaData }) {
           content="3p5W6wHr-TDhnkyuewv0nYJd2S9OuTQlj5__OUyLLcU"
         />
 
-        <title>{"Santha Lakshmi Narayana"}</title>
+        <title>{"Lakshmi Narayana Santha"}</title>
       </Head>
 
       <div>
@@ -86,7 +86,7 @@ export default function Home({ postsMetaData }) {
               Greetings, Programs! in the Matrix called Earth.
             </p>
             <p className="greetings-statement">
-              I'm Santha Lakshmi Narayana, a voyager on a mission to explore the
+              I'm Lakshmi Narayana Santha, a voyager on a mission to explore the
               digital universe.
             </p>
           </div>

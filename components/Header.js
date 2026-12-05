@@ -60,7 +60,7 @@ export default function Header(props) {
               (e.target.style.color = header_left_link_active)
             }
           >
-            <b>Santha Lakshmi Narayana</b>
+            <b>Lakshmi Narayana Santha</b>
           </Link>
         </div>
 

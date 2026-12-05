@@ -1,7 +1,7 @@
 const alt_delim = ":=:",
   text_arr_delim = "^^^",
   text_delim = "$$$";
-const def_alt = "Santha Lakshmi Narayana",
+const def_alt = "Lakshmi Narayana Santha",
   def_width = "100%",
   def_margin = "0%",
   def_text_arr = [];
@@ -61,20 +61,20 @@ export default function NextOptimizedImage({ img_props }) {
       <span className="img-text">
         {Array.isArray(imgTextArr) === true && imgTextArr.length > 0
           ? imgTextArr.map((item, index) => {
-              const itemArr = item.split(text_delim);
-              if (itemArr.length == 2)
-                return (
-                  <a
-                    key={itemArr[0]}
-                    href={itemArr[1]}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    {itemArr[0]}
-                  </a>
-                );
-              else return <span key={itemArr[0]}>{itemArr[0]}</span>;
-            })
+            const itemArr = item.split(text_delim);
+            if (itemArr.length == 2)
+              return (
+                <a
+                  key={itemArr[0]}
+                  href={itemArr[1]}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {itemArr[0]}
+                </a>
+              );
+            else return <span key={itemArr[0]}>{itemArr[0]}</span>;
+          })
           : null}
       </span>
 
