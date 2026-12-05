@@ -71,7 +71,7 @@ export default function Home({ postsMetaData }) {
         <link rel="canonical" href="https://lnrsantha.github.io/" />
         <meta
           name="google-site-verification"
-          content="-yVlHhBynj1FLjscdNgBRDzlsfz_7mxTMUrbhw1igAQ"
+          content="3p5W6wHr-TDhnkyuewv0nYJd2S9OuTQlj5__OUyLLcU"
         />
 
         <title>{"Lakshmi Narayana Santha"}</title>

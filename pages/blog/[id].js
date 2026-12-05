@@ -12,6 +12,7 @@ import NextOptimizedImage from "../../components/NextOptimizedImage.js";
 import HoverableLink from "../../components/HoverableLink.js";
 import CodeSyntaxHighlighter from "../../components/CodeSyntaxHighlighter.js";
 import Footer from "../../components/Footer.js";
+import BlogProgress from "../../components/BlogProgress";
 
 const c1 = "#071013",
   c2 = "#fffecb",
@@ -360,6 +361,7 @@ export default function Blog({ postMetadata, postContent }) {
 
       <Header />
 
+      <BlogProgress />
       <article className="blog-content">
         <MDXRemote {...postContent} components={components} />
       </article>
