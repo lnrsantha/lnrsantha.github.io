@@ -72,7 +72,7 @@ export default function Home({ postsMetaData }) {
         google-site-verification=-
         <meta
           name="google-site-verification"
-          content="-yVlHhBynj1FLjscdNgBRDzlsfz_7mxTMUrbhw1igAQ"
+          content="yVlHhBynj1FLjscdNgBRDzlsfz_7mxTMUrbhw1igAQ"
         />
 
         <title>{"Lakshmi Narayana Santha"}</title>
