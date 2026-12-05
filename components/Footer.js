@@ -114,7 +114,7 @@ export default function Footer(props) {
           {props.github == true ? (
             <div className="link-item">
               <a
-                href="https://github.com/santhalakshminarayana"
+                href="https://github.com/lnrsantha"
                 className="link"
                 rel="noreferrer"
                 target=" _blank"

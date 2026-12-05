@@ -69,7 +69,6 @@ export default function Home({ postsMetaData }) {
 
         <link rel="icon" href="/images/santha-lakshmi-narayana-logo.png?" />
         <link rel="canonical" href="https://lnrsantha.github.io/" />
-        google-site-verification=-
         <meta
           name="google-site-verification"
           content="yVlHhBynj1FLjscdNgBRDzlsfz_7mxTMUrbhw1igAQ"
