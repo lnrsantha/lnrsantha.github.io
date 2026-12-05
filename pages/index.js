@@ -69,9 +69,10 @@ export default function Home({ postsMetaData }) {
 
         <link rel="icon" href="/images/santha-lakshmi-narayana-logo.png?" />
         <link rel="canonical" href="https://lnrsantha.github.io/" />
+        google-site-verification=-
         <meta
           name="google-site-verification"
-          content="3p5W6wHr-TDhnkyuewv0nYJd2S9OuTQlj5__OUyLLcU"
+          content="-yVlHhBynj1FLjscdNgBRDzlsfz_7mxTMUrbhw1igAQ"
         />
 
         <title>{"Lakshmi Narayana Santha"}</title>
