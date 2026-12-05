@@ -14,7 +14,7 @@ const c1 = "#071013",
 
 const quote = c5;
 
-const home_page_url = "https://santhalakshminarayana.github.io/";
+const home_page_url = "https://lnrsantha.github.io/";
 
 export default function Tags({ postsMetaData, tagName }) {
   return (

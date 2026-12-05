@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://santhalakshminarayana.github.io
+Host: https://lnrsantha.github.io
 
 # Sitemaps
-Sitemap: https://santhalakshminarayana.github.io/sitemap.xml
+Sitemap: https://lnrsantha.github.io/sitemap.xml

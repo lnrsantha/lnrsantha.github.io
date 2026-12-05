@@ -18,7 +18,7 @@ const header_background = c4,
   greetings_statement = c6,
   quote_color = c5;
 
-const home_page_url = "https://santhalakshminarayana.github.io/";
+const home_page_url = "https://lnrsantha.github.io/";
 const description =
   "I'm Santha Lakshmi Narayana, a voyager on mission exploring digital universe to understand how it works.";
 
@@ -68,7 +68,7 @@ export default function Home({ postsMetaData }) {
         <meta name="twitter:creator" content="@santhalakshminarayana" />
 
         <link rel="icon" href="/images/santha-lakshmi-narayana-logo.png?" />
-        <link rel="canonical" href="https://santhalakshminarayana.github.io/" />
+        <link rel="canonical" href="https://lnrsantha.github.io/" />
         <meta
           name="google-site-verification"
           content="3p5W6wHr-TDhnkyuewv0nYJd2S9OuTQlj5__OUyLLcU"

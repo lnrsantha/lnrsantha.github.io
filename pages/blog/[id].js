@@ -281,7 +281,7 @@ const components = {
   },
 };
 
-const home_page_url = "https://santhalakshminarayana.github.io/";
+const home_page_url = "https://lnrsantha.github.io/";
 
 export default function Blog({ postMetadata, postContent }) {
   return (

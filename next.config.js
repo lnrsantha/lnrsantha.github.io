@@ -14,8 +14,8 @@ const nextConfig = {
   },
 
   // GitHub Pages settings
-  basePath: ghPages ? "/santhalakshminarayana.github.io" : "",
-  assetPrefix: ghPages ? "/santhalakshminarayana.github.io/" : "",
+  basePath: ghPages ? "/lnrsantha.github.io" : "",
+  assetPrefix: ghPages ? "/lnrsantha.github.io/" : "",
 
   // Turbopack support
   turbopack: {},
@@ -46,8 +46,8 @@ const nextConfig = {
       '/about': { page: '/about' },
     }
   },
-  basePath: ghPages? '/santhalakshminarayana.github.io/' : '',
-  assetPrefix: ghPages ? '/santhalakshminarayana.github.io/' : '',
+  basePath: ghPages? '/lnrsantha.github.io/' : '',
+  assetPrefix: ghPages ? '/lnrsantha.github.io/' : '',
 }
 
 module.exports = withPlugins([

@@ -346,7 +346,7 @@ const styles = `
 
 `;
 
-const home_page_url = "https://santhalakshminarayana.github.io/";
+const home_page_url = "https://lnrsantha.github.io/";
 const description =
   "I'm Santha Lakshmi Narayana working as Software Engineer in Bengaluru, India.";
 
@@ -400,7 +400,7 @@ export default function About_Page(props) {
         <link rel="icon" href="/images/santha-lakshmi-narayana-logo.png?" />
         <link
           rel="canonical"
-          href="https://santhalakshminarayana.github.io/about"
+          href="https://lnrsantha.github.io/about"
         />
 
         <title>{"About - Santha Lakshmi Narayana"}</title>
